@@ -1,0 +1,6 @@
+nbproject/
+/.vscode
+.DS_Store
+.ftpquota
+vendor/
+composer.lock
