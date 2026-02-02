@@ -4,3 +4,4 @@ nbproject/
 .ftpquota
 vendor/
 composer.lock
+assets/uploads/
